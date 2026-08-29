@@ -1,0 +1,172 @@
+<!-- HTML: Hypertext Markup Language,created by "Tim Berner Lee" in 1991.
+ Hypertext:It allows user to navigate between web pages by clicking links,
+ a links should be open on another tab.
+
+ Markup language: It uses tags and tells the browser how to display text,heading,links etc.
+ >>HTMl nothing but Skeleton.
+ >>It gives structure to web page.
+ >>It contains text known tags.
+
+ SYNTAX:
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    
+    <title>Document</title>
+ </head>
+ <body>
+    
+ </body>
+ </html>
+
+
+ Why html?
+ >>used to build the basic structure of a web page.
+
+ why html 5?
+ >> it introduce video and audio support.
+ >>semantic tag
+ >>canvas graphics
+ >>Local storage
+
+ What is html tag?
+ >> Html instruction is called tags.
+ >> Tag act like container for content.
+ >> Enclosed with <> angular brackets.
+        Types:-
+        -open tag( <p></P>)
+        -closed tag( <br><hr>)
+
+ what is an HTML element?
+ >>It's an complete set of tag.
+            example:-<p> content</p>
+
+ what is html attribute?
+ >> Attribute can give extra information to elements.
+    example:-<a href="google.com">Visit google<a>
+    Syntax:-<tag attribute="value">
+
+ HTML text Formatting?
+  <b>Bold</b>
+  <strong>Important text</strong>
+  <i>italic</i>
+  <em>emphasized text</em>
+  <u>underlined</u>
+  <mark>Highlihted</mark>
+  <small>small text</small>
+  <delete>Deleted</delete>
+  <ins>inserted</ins>
+
+ HTML heading?
+  >>It defines heading.
+  >>Displayed in larger and bold font
+  >>6 levels of heading
+     --h1,h2,h3,h4,h5,h6,,h1 is larger heading and  h6 is smallest heading.
+
+ Semantic element?
+  >>It describe the purpose of content.
+  --example:-<article></article>
+             <section></section>
+             <header>
+                <h1>Welcome</h1>
+             </header>
+             <footer></footer>
+
+
+ Non-Semantic element:-
+  >>It don't have any meaning.
+  >>They don't tell anything about content they contain.
+  >>Used for grouping purpose.
+  --example:-DiV: It is generic container for grouping other html element together.
+
+  NOTE: COMMONLY USED FOR LAYOUT AND STYLING PURPOSES.
+  SYNTAX: <div>
+               <h1>---</h1>
+                  <p>---</p>
+         </div> 
+
+
+   Span:used to apply css styles or javascript functions to a specefic part of content.
+   --example:<p>Hello<span style="color:red">world</spam></p>
+ 
+   HTML LIST:
+    -Unordered List
+    -ordered List
+   Unordered List:
+         List display items in bullet format.
+         Encloosed with <ul></ul> tag.
+         --example:-<ul type="circle">
+                        <li>home</li>
+                        <li>about</li>
+                   </ul> 
+
+
+   Ordered List:
+         List display item in number format.
+         Enclosed with <ol></ol> tag.
+         --example:- <ol>
+                       <li>home</li>
+                       <li>About</li>
+
+                      </ol> 
+   
+                      
+   HTML image: It is used to embed an image in a webpage.
+      example:-<img src="nature.jpg"alt"Nature"width="300">
+
+   HTML Link:The anchoe tag <a> in html is used to hyperlinks.
+      example:-<a href="https://www.google.com">open Google</a> 
+   
+   HTML table:HTML table is used to display data in tabular format.
+      example:-<table border="1">
+                  <tr>
+                     <th>Name</th>
+                     <th>Age</th>
+                  </tr>
+                  <tr>
+                     <td>nisha</td>
+                     <td>25</td>
+                  </tr>
+               </table>
+
+
+
+ HTML Form:it is used to collect user input and send to server for processing.
+      example:-<form>
+                  <label>Username</label>
+                  <input type="text">
+                </form>
+ Input types:-text,password,email,number,date,file,checkbox,radio,submit.
+
+ HTML multimedia:
+
+ Video:-
+                <video width=""control>
+                  <source src="movie.mp4" type="video/mp4">
+                </video>
+
+ Audio:-       <audio controls>
+                  <source src="song.mp3" type="audio/mp3">
+               </audio>
+
+ HTML iframe Tag:- It is used to embed another webpage or external content inside current page.
+ example:-Embed google map
+               <iframe src="url.map=embed"width="600"height="450">
+                < /iframe>
+
+
+   HTML Canvas:-
+   It is most used HTML5 element which is used to draw graphics,animation and image 
+   on a webpage dynamically using javascript.
+
+   example:
+   <canvas id ="mycanvas" width="200"height="100">
+   </canvas>
+
+   <script>
+      const canvas=document.getElementByID("myCanvas");
+      const ctx=canvas.getcontext("2d");
+      ctx.fillstyle="red";
+      ctx.fillrect(10,10,150,75);
+   </script>
+-->

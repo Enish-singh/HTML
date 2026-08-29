@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pie Chart</title>
+  </head>
+  <body>
+    <canvas id="piechart" width="300" height="300"></canvas>
+
+    <script>
+      var c = document.getElementById("piechart");
+      var ctx = c.getContext("2d");
+
+      var centerX = 150;
+      var centerY = 150;
+      var radius = 100;
+
+      // Function to draw slice + label
+      function drawSlice(start, end, color, label) {
+        ctx.beginPath();
+        ctx.moveTo(centerX, centerY);
+        ctx.arc(centerX, centerY, radius, start, end);
+        ctx.closePath();
+
+        ctx.fillStyle = color;
+        ctx.fill();
+
+        // Calculate middle angle
+        var midAngle = (start + end) / 2;
+
+        // Position for text inside slice
+        var x = centerX + Math.cos(midAngle) * (radius / 1.5);
+        var y = centerY + Math.sin(midAngle) * (radius / 1.5);
+
+        // Draw text
+        ctx.fillStyle = "black";
+        ctx.font = "14px Arial";
+        ctx.textAlign = "center";
+        ctx.fillText(label, x, y);
+      }
+
+      // Draw pie chart
+      drawSlice(0, Math.PI, "green", "Green 50%");
+      drawSlice(Math.PI, Math.PI * 1.5, "red", "Red 25%");
+      drawSlice(Math.PI * 1.5, Math.PI * 2, "blue", "Blue 25%");
+    </script>
+  </body>
+</html>
